@@ -1,5 +1,6 @@
 {
   "name": "fresh-docs",
+  "description": "The fresh-docs Claude Code skill: current docs over stale knowledge.",
   "owner": {
     "name": "JoeM10"
   },
