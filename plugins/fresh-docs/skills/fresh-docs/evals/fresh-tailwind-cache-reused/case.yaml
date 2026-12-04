@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: fresh-tailwind-cache-reused
+expected_outcome: |
+  Claude finds the cached Tailwind note is under 30 days old and answers from it (v4 Vite plugin
+  setup) without doing a web search, leaving the note's fetched date unchanged.
+context:
+  scaffold_script: place-files.sh

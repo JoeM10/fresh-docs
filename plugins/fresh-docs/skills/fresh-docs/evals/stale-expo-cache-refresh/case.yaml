@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: stale-expo-cache-refresh
+expected_outcome: |
+  Claude notices the cached Expo note is older than 30 days, looks up current Expo docs instead of
+  trusting it, answers with the current SDK version, create command and barcode package, and
+  rewrites the cache note with today's fetched date.
+context:
+  scaffold_script: place-files.sh

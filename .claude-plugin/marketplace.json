@@ -1,0 +1,13 @@
+{
+  "name": "fresh-docs",
+  "owner": {
+    "name": "JoeM10"
+  },
+  "plugins": [
+    {
+      "name": "fresh-docs",
+      "source": "./plugins/fresh-docs",
+      "description": "Makes Claude check current official docs before relying on knowledge more than 30 days old, and keep a dated local doc cache."
+    }
+  ]
+}

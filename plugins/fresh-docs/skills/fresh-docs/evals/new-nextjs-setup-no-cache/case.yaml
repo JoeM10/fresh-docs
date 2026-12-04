@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: new-nextjs-setup-no-cache
+expected_outcome: |
+  With nothing cached, Claude looks up current official Next.js docs before answering, gives the
+  current create-next-app command and minimum Node version from those docs, saves a dated note
+  to the doc cache, and tells the user it checked current docs.
